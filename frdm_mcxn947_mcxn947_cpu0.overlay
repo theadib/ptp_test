@@ -1,0 +1,9 @@
+/*
+ * Copyright 2025 NXP
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/* Enable the ENET QoS PTP clock for the FRDM-MCXN947 board */
+&enet_ptp_clock {
+	status = "okay";
+};
